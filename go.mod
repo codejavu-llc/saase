@@ -1,6 +1,6 @@
 module github.com/codejavu-llc/saase/v2
 
-go 1.26.6
+go 1.26.12
 
 require (
 	golang.org/x/net v0.58.0
